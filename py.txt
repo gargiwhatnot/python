@@ -1,0 +1,48 @@
+VARIABLE
+-need piece of info basically a NAME
+ex- character_name = "John"
+    character_age = "35"
+
+adding strings together is done by +
+character_name = "Gargi"
+character_age ="21"
+print("I am " + character_name +",")
+print("I am " + character_age + ",")
+print("I like called Gargi")
+print("but not being 25")
+
+CONCENTATION
+variable + "string"
+
+FUNCTIONS - block of code to run in which we can perform a specific block of code to perform a specific operations.
+we can get info abt strings and  modify our strings
+
+upper
+lower
+isupper/islower
+(len) lenght - length of the string
+[] = indexing
+index function = tells where a specific character is location in the string
+ - dont work for number values
+replace = replace character in string
+ -.replace("old_string","new_string")
+
+NUMBERS(functions)
+can perform arithmetic operations
+modulus operations
+
+functions
+str = can concent number + "strings"
+abs = absolute value
+pow = power
+max = larger of the two number
+min
+round
+floor = ground value of decimal
+ceil = round value up of decimal
+sqrt = square root
+
+from math import * 
+- gives access to maths functions and operations
+- use at the start of the code
+
