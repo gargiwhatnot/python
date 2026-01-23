@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="43266f2d-47fc-4708-8c4d-98fdcf5c4847" name="Changes" comment="" />
+    <list default="true" id="43266f2d-47fc-4708-8c4d-98fdcf5c4847" name="Changes" comment="first commit - python practice">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,10 +33,16 @@
     "Python.numbers.executor": "Run",
     "Python.strings.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
     "settings.editor.selected.configurable": "vcs.Git"
+  },
+  "keyToStringList": {
+    "ChangesTree.GroupingKeys": [
+      "repository"
+    ]
   }
 }]]></component>
   <component name="RunManager">
@@ -132,7 +140,28 @@
       <option name="presentableId" value="Default" />
       <updated>1769006138759</updated>
     </task>
+    <task id="LOCAL-00001" summary="first commit - python practice">
+      <option name="closed" value="true" />
+      <created>1769177161058</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769177161058</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first commit - python practice">
+      <option name="closed" value="true" />
+      <created>1769177264591</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1769177264591</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit - python practice" />
+    <option name="LAST_COMMIT_MESSAGE" value="first commit - python practice" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
