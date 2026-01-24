@@ -5,14 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="43266f2d-47fc-4708-8c4d-98fdcf5c4847" name="Changes" comment="first commit - python practice">
-      <change afterPath="$PROJECT_DIR$/cal.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/list_func.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lists.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/matlib_game.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tuples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cal2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dictionaries.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/functions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/if.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/if_stat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/return_stat.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/input.py" beforeDir="false" afterPath="$PROJECT_DIR$/input.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/strings.py" beforeDir="false" afterPath="$PROJECT_DIR$/strings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tuples.py" beforeDir="false" afterPath="$PROJECT_DIR$/tuples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tuples.txt" beforeDir="false" afterPath="$PROJECT_DIR$/tuples.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,12 +57,18 @@
   "keyToString": {
     "Python.app.executor": "Run",
     "Python.cal.executor": "Run",
+    "Python.cal2.executor": "Run",
+    "Python.dictionaries.executor": "Run",
+    "Python.functions.executor": "Run",
+    "Python.if.executor": "Run",
+    "Python.if_stat.executor": "Run",
     "Python.input.executor": "Run",
     "Python.list_func.executor": "Run",
     "Python.lists.executor": "Run",
     "Python.main.executor": "Run",
     "Python.matlib_game.executor": "Run",
     "Python.numbers.executor": "Run",
+    "Python.return_stat.executor": "Run",
     "Python.strings.executor": "Run",
     "Python.tuples.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -69,6 +76,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/coolg/Desktop/python",
     "settings.editor.selected.configurable": "preferences.pluginManager"
   },
   "keyToStringList": {
@@ -77,6 +85,11 @@
     ]
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\coolg\Desktop\python" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="learning" />

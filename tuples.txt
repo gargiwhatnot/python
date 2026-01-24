@@ -1,0 +1,35 @@
+TUPLES
+- written under []
+- container in which we can store diff values
+- similar to lists
+- but have key diff from list
+- immutable = cant be changed or modified
+- have starting index 0
+- basic variable "coordinates"
+
+
+diff between tuples and lists
+
+lists can be mutated - add, delete, modify the list
+tuples cant
+
+FUNCTIONS
+- collection of code that performs a specific task
+- all lower case
+- seperate the words by _
+
+PARAMETER
+- piece of information we give the functions
+- can be used to call the function by
+   def function_name(parameter_name):
+
+RETURN STATEMENT
+- we call the function and we want some info back 
+- thats why we use return keyword
+- return info from the function
+- no line of code after return will run 
+
+DICTIONARIES
+- structure in py which allows us to store key values
+- written under {}
+

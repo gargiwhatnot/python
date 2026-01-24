@@ -1,0 +1,6 @@
+IF
+- used to make a decision in our code
+- checks whether the statement given is true or false
+keywords:
+- and = both conditions needs to be true
+- or = any one condition can be true to print of the +ve sentence
