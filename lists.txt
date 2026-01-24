@@ -1,0 +1,17 @@
+LISTS
+- structure inside of python to store lists of informations
+- data values
+- [list]
+
+LISTS FUNCTIONS
+~extend = add two lists together
+~ append = add individul element at the end of the list
+~ insert = add values in the middle of the list 
+  variable.insert(1, "")
+~ remove any specific value
+~ clear full list
+~ pop = removes the last element of the list
+
+print
+~ index = tells the index of the strings
+~ count = count same values of the list
