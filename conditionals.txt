@@ -4,3 +4,7 @@ IF
 keywords:
 - and = both conditions needs to be true
 - or = any one condition can be true to print of the +ve sentence
+
+WHILE
+- loop through a block of code multiple times
+- 
